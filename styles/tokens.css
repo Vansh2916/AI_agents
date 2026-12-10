@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Design Tokens — Editorial Light & Studio Dark Palettes
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-page: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f3efe7;
+  --bg-code: #14171d;
+  --bg-code-header: #1c2028;
+
+  /* Ink & Text */
+  --text-primary: #171614;
+  --text-secondary: #4a4842;
+  --text-muted: #726e65;
+  --text-code: #e6ebf2;
+  --text-on-accent: #ffffff;
+
+  /* Borders */
+  --border-subtle: #e6e1d6;
+  --border-strong: #cfc8b8;
+
+  /* Accents */
+  --accent-primary: #c84b31;
+  --accent-primary-soft: rgba(200, 75, 49, 0.1);
+  --accent-secondary: #1d4ed8;
+  --accent-secondary-soft: rgba(29, 78, 216, 0.09);
+  --accent-emerald: #0e7c5b;
+  --accent-emerald-soft: rgba(14, 124, 91, 0.1);
+  --accent-amber: #b45309;
+  --accent-amber-soft: rgba(180, 83, 9, 0.1);
+  --accent-purple: #6d28d9;
+  --accent-purple-soft: rgba(109, 40, 217, 0.09);
+
+  /* Typography */
+  --font-serif: "Newsreader", "Iowan Old Style", "Georgia", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, monospace;
+
+  /* Layout & Spacing */
+  --max-width-shell: 1200px;
+  --max-width-prose: 740px;
+  --header-height: 64px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(23, 22, 20, 0.05);
+  --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.07);
+  --shadow-lg: 0 16px 40px rgba(23, 22, 20, 0.1);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  --bg-page: #0e1015;
+  --bg-surface: #151821;
+  --bg-elevated: #1c202b;
+  --bg-code: #0b0d11;
+  --bg-code-header: #131720;
+
+  --text-primary: #eceef2;
+  --text-secondary: #b7becb;
+  --text-muted: #828b9b;
+  --text-code: #e6ebf2;
+  --text-on-accent: #ffffff;
+
+  --border-subtle: #262b38;
+  --border-strong: #373f52;
+
+  --accent-primary: #f06a4e;
+  --accent-primary-soft: rgba(240, 106, 78, 0.15);
+  --accent-secondary: #60a5fa;
+  --accent-secondary-soft: rgba(96, 165, 250, 0.14);
+  --accent-emerald: #34d399;
+  --accent-emerald-soft: rgba(52, 211, 153, 0.14);
+  --accent-amber: #fbbf24;
+  --accent-amber-soft: rgba(251, 191, 36, 0.14);
+  --accent-purple: #a78bfa;
+  --accent-purple-soft: rgba(167, 139, 250, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.55);
+}
